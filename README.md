@@ -1,0 +1,2 @@
+# namaz-time
+Namaz timings
